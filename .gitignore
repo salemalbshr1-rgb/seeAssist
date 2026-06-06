@@ -1,0 +1,38 @@
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── Models & large binaries (too big for GitHub) ─────────
+models/face_trained.yml
+models/face_encodings*.pickle
+models/face_calibration.pickle
+models/face_templates.pickle
+models/face_labels.pickle
+models/*.onnx
+models/*.pt
+models/dataset/
+
+# ── InsightFace downloaded models ─────────────────────────
+# (auto-downloaded on first run, no need to commit)
+
+# ── IDE / OS ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ── Logs & temp ───────────────────────────────────────────
+*.log
+*.tmp
